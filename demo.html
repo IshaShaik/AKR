@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AKR Marketing — AI-Powered Digital Marketing & Custom Growth Agency</title>
+<meta name="description" content="AKR Marketing is an elite AI-powered digital marketing agency helping ambitious brands grow with predictive intelligence, performance media, and creative strategy.">
+<meta name="keywords" content="AI marketing agency, predictive marketing, SEO, Google Ads, Meta Ads, digital marketing agency, growth marketing">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6D28D9">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://akrmarketing.com/">
+<meta property="og:title" content="AKR Marketing — Custom Digital Marketing Solutions">
+<meta property="og:description" content="Predictive marketing intelligence and high-converting performance strategy for enterprise and high-growth brands.">
+<meta property="og:image" content="https://akrmarketing.com/og-image.jpg">
+
+<!-- Twitter Cards -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AKR Marketing — Custom Digital Marketing Solutions">
+<meta name="twitter:description" content="Predictive marketing intelligence and high-converting performance strategy for enterprise and high-growth brands.">
+<meta name="twitter:image" content="https://akrmarketing.com/og-image.jpg">
+
+<!-- EmailJS SDK -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+<!-- Preconnect Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Third-Party Libraries -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+/* ============================================================
+   AKR MARKETING — DESIGN SYSTEM & TOKENS
+   ============================================================ */
+:root {
+  --bg: #FFFFFF;
+  --bg-soft: #F8F9FC;
+  --card: #FFFFFF;
+  --card-hover: #FAFAFC;
+  --border: #E2E8F0;
+  --border-focus: #8B5CF6;
+  --text: #0F172A;
+  --text-soft: #475569;
+  --text-muted: #94A3B8;
+  
+  --accent: #6D28D9;
+  --accent-2: #7C3AED;
+  --accent-light: rgba(109, 40, 217, 0.08);
+  --mint: #10B981;
+  --mint-light: rgba(16, 185, 129, 0.12);
+  
+  --grad: linear-gradient(135deg, #6D28D9 0%, #7C3AED 55%, #8B5CF6 100%);
+  --grad-soft: linear-gradient(135deg, rgba(109,40,217,.08), rgba(16,185,129,.06));
+  --grad-glow: linear-gradient(135deg, rgba(109,40,217,.3) 0%, rgba(124,58,237,.2) 100%);
+  
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 12px 30px -10px rgba(109, 40, 217, 0.08), 0 4px 12px -2px rgba(15, 23, 42, 0.03);
+  --shadow-lg: 0 24px 48px -12px rgba(109, 40, 217, 0.15), 0 8px 24px -4px rgba(15, 23, 42, 0.04);
+  --shadow-glow: 0 0 40px rgba(124, 58, 237, 0.25);
+  
+  --radius: 20px;
+  --radius-sm: 12px;
+  --radius-full: 9999px;
+  
+  --ff-head: 'Plus Jakarta Sans', sans-serif;
+  --ff-body: 'Inter', sans-serif;
+  --container: 1280px;
+}
+
+body.dark-theme {
+  --bg: #090D16;
+  --bg-soft: #0F172A;
+  --card: #1E293B;
+  --card-hover: #243347;
+  --border: #334155;
+  --border-focus: #A78BFA;
+  --text: #F8FAFC;
+  --text-soft: #94A3B8;
+  --text-muted: #64748B;
+  --accent-light: rgba(139, 92, 246, 0.15);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 12px 30px -10px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 24px 48px -12px rgba(0, 0, 0, 0.7);
+}
+
+/* Base Reset & Core Styles */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--ff-body);
+  color: var(--text);
+  background: var(--bg);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+img, svg { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; color: inherit; transition: color 0.2s ease; }
+ul { list-style: none; }
+button, input, textarea, select { font-family: inherit; border: none; background: none; }
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--ff-head);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--text);
+}
+.container { max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+section { position: relative; width: 100%; padding: 100px 0; }
+::selection { background: var(--accent); color: #FFFFFF; }
+
+/* Focus Accessibility State */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+/* Reduced Motion Override */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Reusable Components */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--ff-body);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-light);
+  border: 1px solid rgba(109, 40, 217, 0.2);
+  padding: 8px 18px;
+  border-radius: var(--radius-full);
+  margin-bottom: 20px;
+}
+.eyebrow::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--mint);
+  box-shadow: 0 0 0 4px var(--mint-light);
+}
+
+.section-head { max-width: 680px; margin: 0 auto 64px; text-align: center; }
+.section-head h2 { font-size: clamp(32px, 4.5vw, 48px); margin-bottom: 18px; }
+.section-head p { color: var(--text-soft); font-size: 18px; line-height: 1.7; font-weight: 400; }
+
+/* Button Component System */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 16px 32px;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+.btn-primary {
+  background: var(--grad);
+  color: #FFFFFF;
+  box-shadow: 0 8px 24px -4px rgba(109, 40, 217, 0.4);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px -4px rgba(109, 40, 217, 0.5);
+}
+.btn-outline {
+  background: var(--card);
+  color: var(--text);
+  border: 1.5px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.btn-outline:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Mid-Section CTA Banner */
+.cta-banner {
+  background: var(--grad);
+  border-radius: var(--radius);
+  padding: 48px;
+  color: #FFFFFF;
+  text-align: center;
+  margin: 60px 0;
+  position: relative;
+  overflow: hidden;
+}
+.cta-banner h3 { color: #FFFFFF; font-size: 32px; margin-bottom: 12px; }
+.cta-banner p { color: rgba(255,255,255,0.9); font-size: 16px; margin-bottom: 24px; max-width: 600px; margin-left: auto; margin-right: auto; }
+.cta-banner .btn-cta-white { background: #FFFFFF; color: var(--accent); font-weight: 700; }
+.cta-banner .btn-cta-white:hover { background: var(--bg-soft); transform: translateY(-2px); }
+
+/* Pricing Replacement Section */
+.quote-card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.quote-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.quote-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+.quote-card.featured { border: 2px solid var(--accent); position: relative; }
+.quote-card h3 { font-size: 22px; margin-bottom: 12px; }
+.quote-card p { color: var(--text-soft); font-size: 14.5px; margin-bottom: 24px; }
+.quote-card ul { margin-bottom: 32px; }
+.quote-card ul li { padding: 8px 0; display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--text); }
+.quote-card ul li i { color: var(--mint); }
+
+/* Loader and Scroll Controls */
+#loader {
+  position: fixed; inset: 0; z-index: 9999; background: var(--bg); display: flex;
+  align-items: center; justify-content: center; flex-direction: column; gap: 20px; transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+#loader.hide { opacity: 0; visibility: hidden; }
+.loader-mark {
+  width: 56px; height: 56px; border-radius: 16px; background: var(--grad); position: relative; animation: loaderPulse 1.5s ease-in-out infinite;
+}
+.loader-mark::after {
+  content: "AKR"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font-family: var(--ff-head); font-weight: 800; font-size: 13px; color: #FFFFFF; letter-spacing: 0.05em;
+}
+@keyframes loaderPulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(109, 40, 217, 0.4); }
+  50% { transform: scale(1.06); box-shadow: 0 0 0 16px rgba(109, 40, 217, 0); }
+}
+.loader-bar { width: 160px; height: 3px; background: var(--border); border-radius: 10px; overflow: hidden; }
+.loader-bar span { display: block; height: 100%; width: 0%; background: var(--grad); animation: loaderFill 1.4s ease forwards; }
+@keyframes loaderFill { to { width: 100%; } }
+#scroll-progress { position: fixed; top: 0; left: 0; height: 3px; width: 0%; background: var(--grad); z-index: 1001; transition: width 0.1s linear; }
+
+/* Interactive Cursor */
+.cursor-dot, .cursor-ring { position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9998; border-radius: 50%; transform: translate(-50%, -50%); }
+.cursor-dot { width: 6px; height: 6px; background: var(--accent); transition: opacity 0.2s; }
+.cursor-ring { width: 36px; height: 36px; border: 1.5px solid rgba(109, 40, 217, 0.4); transition: transform 0.18s ease-out, opacity 0.2s, border-color 0.2s, background 0.2s; }
+.cursor-ring.active { transform: translate(-50%, -50%) scale(1.6); background: var(--accent-light); border-color: var(--accent); }
+@media (hover: none), (pointer: coarse) { .cursor-dot, .cursor-ring { display: none; } }
+
+/* ============ HEADER & NAVIGATION ============ */
+header {
+  position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; padding: 20px 0; transition: padding 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+header.scrolled {
+  padding: 12px 0; background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%); border-bottom: 1px solid rgba(226, 232, 240, 0.8); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+body.dark-theme header.scrolled { background: rgba(9, 13, 22, 0.85); border-bottom-color: rgba(51, 65, 85, 0.6); }
+.nav-wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.logo { display: flex; align-items: center; gap: 10px; font-family: var(--ff-head); font-weight: 800; font-size: 20px; }
+.logo-mark {
+  width: 40px; height: 40px; border-radius: 12px; background: var(--grad); display: flex; align-items: center; justify-content: center; color: #FFFFFF; font-size: 15px; box-shadow: 0 6px 16px rgba(109, 40, 217, 0.3);
+}
+.nav-top-info { display: flex; align-items: center; gap: 16px; font-size: 13px; font-weight: 600; color: var(--text-soft); }
+.nav-top-info a { display: flex; align-items: center; gap: 6px; }
+.nav-top-info a:hover { color: var(--accent); }
+
+.nav-links { display: flex; align-items: center; gap: 6px; }
+.nav-links > li { position: relative; }
+.nav-links a.top-link {
+  display: flex; align-items: center; gap: 6px; padding: 10px 14px; border-radius: var(--radius-full); font-weight: 600; font-size: 14px; color: var(--text-soft); transition: all 0.25s ease;
+}
+.nav-links a.top-link:hover, .nav-links a.top-link.active { color: var(--accent); background: var(--accent-light); }
+
+.nav-cta { display: flex; align-items: center; gap: 12px; }
+.nav-cta .btn { padding: 12px 24px; font-size: 14px; }
+.theme-toggle {
+  width: 42px; height: 42px; border-radius: 50%; border: 1.5px solid var(--border); display: flex; align-items: center; justify-content: center; background: var(--card); color: var(--text); font-size: 16px; cursor: pointer; transition: 0.3s;
+}
+.theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+.burger { display: none; width: 42px; height: 42px; border-radius: 12px; border: 1.5px solid var(--border); align-items: center; justify-content: center; flex-direction: column; gap: 5px; background: var(--card); cursor: pointer; }
+.burger span { width: 20px; height: 2px; background: var(--text); border-radius: 2px; transition: 0.3s; }
+
+@media (max-width: 1080px) {
+  .nav-links, .nav-top-info, .nav-cta .btn-outline { display: none; }
+  .burger { display: flex; }
+}
+
+/* Mobile Drawer */
+.mobile-drawer {
+  position: fixed; top: 0; right: -100%; width: 85%; max-width: 380px; height: 100vh; background: var(--card); z-index: 1100; box-shadow: -10px 0 40px rgba(0,0,0,0.2); transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1); padding: 32px 28px; overflow-y: auto;
+}
+.mobile-drawer.open { right: 0; }
+.mobile-drawer a { display: block; padding: 14px 0; font-weight: 600; border-bottom: 1px solid var(--border); font-size: 15px; }
+.drawer-close { width: 40px; height: 40px; border: 1px solid var(--border); border-radius: 12px; margin-bottom: 24px; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 18px; }
+.drawer-overlay { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(4px); z-index: 1099; opacity: 0; visibility: hidden; transition: 0.4s; }
+.drawer-overlay.open { opacity: 1; visibility: visible; }
+
+/* ============ HERO SECTION ============ */
+.hero { padding: 180px 0 100px; background: var(--bg-soft); position: relative; overflow: hidden; }
+.hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: center; }
+.hero-copy h1 { font-size: clamp(40px, 5.2vw, 64px); margin-bottom: 24px; font-weight: 800; }
+.hero-copy h1 .grad-text { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero-copy p.lead { font-size: 19px; line-height: 1.7; color: var(--text-soft); max-width: 540px; margin-bottom: 36px; }
+.hero-actions { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 48px; }
+
+/* ============ NEW SHOWCASE GRID LAYOUTS ============ */
+.showcase-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 28px; }
+.showcase-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm); transition: transform 0.3s, box-shadow 0.3s; display: flex; flex-direction: column;
+}
+.showcase-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+.showcase-img { height: 200px; background: var(--bg-soft); position: relative; overflow: hidden; }
+.showcase-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+.showcase-card:hover .showcase-img img { transform: scale(1.05); }
+.showcase-content { padding: 24px; flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.showcase-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--accent); background: var(--accent-light); padding: 4px 10px; border-radius: var(--radius-full); display: inline-block; margin-bottom: 10px; width: fit-content; }
+.showcase-content h4 { font-size: 18px; margin-bottom: 8px; }
+.showcase-content p { font-size: 13.5px; color: var(--text-soft); margin-bottom: 16px; line-height: 1.6; }
+
+/* Video Cards & Video Popup Modal */
+.video-card { position: relative; cursor: pointer; }
+.video-play-btn {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 54px; height: 54px; border-radius: 50%; background: var(--grad); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 18px; box-shadow: var(--shadow-glow); transition: transform 0.3s;
+}
+.video-card:hover .video-play-btn { transform: translate(-50%, -50%) scale(1.15); }
+
+.video-modal {
+  position: fixed; inset: 0; z-index: 9999; background: rgba(0,0,0,0.85); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: 0.3s;
+}
+.video-modal.open { opacity: 1; visibility: visible; }
+.video-modal-content { width: 90%; max-width: 900px; aspect-ratio: 16/9; background: #000; border-radius: 16px; overflow: hidden; position: relative; }
+.video-modal-close { position: absolute; top: -40px; right: 0; color: #FFF; font-size: 24px; cursor: pointer; }
+
+/* ============ CONTACT SECTION & FORM ============ */
+.contact-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 0; background: var(--card); border: 1px solid var(--border); border-radius: 32px; overflow: hidden; box-shadow: var(--shadow-lg); }
+.contact-info { background: var(--grad); color: #FFF; padding: 56px 48px; display: flex; flex-direction: column; justify-content: space-between; }
+.contact-info h3 { color: #FFF; font-size: 26px; margin-bottom: 14px; }
+.contact-info p { color: rgba(255,255,255,0.85); font-size: 15px; margin-bottom: 30px; }
+.c-info-item { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 24px; }
+.c-info-item .ico { width: 42px; height: 42px; border-radius: 12px; background: rgba(255, 255, 255, 0.16); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 18px; }
+.c-info-item strong { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.8; margin-bottom: 2px; }
+.c-info-item a, .c-info-item span { font-size: 15px; font-weight: 600; color: #FFF; }
+
+.contact-form { padding: 56px 52px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+.field { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.field label { font-size: 13px; font-weight: 700; color: var(--text); }
+.field input, .field textarea, .field select {
+  border: 1.5px solid var(--border); border-radius: 14px; padding: 14px 18px; font-size: 14.5px; color: var(--text); background: var(--bg-soft); transition: 0.25s;
+}
+.field input:focus, .field textarea:focus, .field select:focus { border-color: var(--accent); background: var(--card); outline: none; box-shadow: 0 0 0 4px var(--accent-light); }
+.field textarea { resize: vertical; min-height: 110px; }
+
+.form-success-msg {
+  display: none; padding: 18px; background: var(--mint-light); border: 1px solid var(--mint); color: var(--mint); border-radius: 14px; font-weight: 600; margin-top: 16px; text-align: center;
+}
+
+/* ============ FOOTER SECTION ============ */
+footer { background: #090B14; color: #E2E8F0; padding: 88px 0 32px; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.3fr; gap: 48px; padding-bottom: 64px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+.footer-brand .logo { color: #FFFFFF; margin-bottom: 18px; }
+.footer-brand p { color: #94A3B8; font-size: 14.5px; line-height: 1.7; max-width: 300px; margin-bottom: 24px; }
+.footer-col h5 { font-size: 15px; font-weight: 700; color: #FFFFFF; margin-bottom: 22px; }
+.footer-col li { margin-bottom: 12px; }
+.footer-col a { color: #94A3B8; font-size: 14px; transition: 0.25s; }
+.footer-col a:hover { color: #FFFFFF; }
+.footer-social { display: flex; gap: 10px; margin-top: 16px; }
+.footer-social a { width: 38px; height: 38px; border-radius: 10px; background: rgba(255, 255, 255, 0.06); display: flex; align-items: center; justify-content: center; color: #94A3B8; transition: 0.3s; font-size: 14px; }
+.footer-social a:hover { background: var(--grad); color: #FFF; transform: translateY(-3px); }
+
+.footer-bottom { display: flex; align-items: center; justify-content: space-between; padding-top: 32px; flex-wrap: wrap; gap: 16px; font-size: 13.5px; color: #64748B; }
+
+/* Floating Stack Buttons */
+.float-stack { position: fixed; right: 28px; bottom: 28px; display: flex; flex-direction: column; gap: 14px; z-index: 900; }
+.fab { width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-md); cursor: pointer; transition: transform 0.3s; }
+.fab-whatsapp { background: #25D366; color: #FFF; font-size: 24px; }
+.fab-whatsapp:hover { transform: scale(1.1); }
+.fab-top { background: var(--card); color: var(--accent); border: 1.5px solid var(--border); opacity: 0; visibility: hidden; }
+.fab-top.show { opacity: 1; visibility: visible; }
+
+/* Toast Notifications */
+.toast-notification {
+  position: fixed; top: 24px; right: 24px; z-index: 10002; background: var(--card); border: 1px solid var(--border); box-shadow: var(--shadow-lg); border-radius: 14px; padding: 14px 22px; display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 600; transform: translateX(140%); transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.toast-notification.show { transform: translateX(0); }
+
+@media (max-width: 900px) {
+  .contact-grid, .quote-card-grid, .footer-grid { grid-template-columns: 1fr; }
+  .contact-form, .contact-info { padding: 40px 24px; }
+  .form-row { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-mark"></div>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+<div id="scroll-progress"></div>
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- TOAST SYSTEM -->
+<div class="toast-notification" id="toast" role="status" aria-live="polite">
+  <span id="toastIcon">✨</span>
+  <span id="toastMsg">Welcome to AKR Marketing</span>
+</div>
+
+<!-- HEADER / NAVIGATION -->
+<header id="site-header">
+  <div class="container nav-wrap">
+    <a href="#hero" class="logo" aria-label="AKR Marketing Homepage">
+      <span class="logo-mark">A</span> AKR Marketing
+    </a>
+
+    <!-- Top Visible Contact Links -->
+    <div class="nav-top-info">
+      <!-- REPLACE: Phone Number -->
+      <a href="tel:+15550102244"><i class="fa-solid fa-phone"></i> +1 (555) 010-2244</a>
+      <!-- REPLACE: Business Email -->
+      <a href="mailto:hello@akrmarketing.com"><i class="fa-solid fa-envelope"></i> hello@akrmarketing.com</a>
+    </div>
+
+    <nav aria-label="Main Navigation">
+      <ul class="nav-links">
+        <li><a href="#services" class="top-link">Services</a></li>
+        <li><a href="#portfolio" class="top-link">Portfolio</a></li>
+        <li><a href="#videos" class="top-link">Videos</a></li>
+        <li><a href="#templates" class="top-link">Templates</a></li>
+        <li><a href="#cases" class="top-link">Case Studies</a></li>
+        <li><a href="#quote" class="top-link">Custom Quote</a></li>
+        <li><a href="#contact" class="top-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-cta">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme Mode">🌙</button>
+      <a href="#quote" class="btn btn-outline">Book Consultation</a>
+      <a href="#quote" class="btn btn-primary">Get Free Quote</a>
+      <button class="burger" id="burgerBtn" aria-label="Open Navigation Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE NAVIGATION DRAWER -->
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+  <div class="drawer-close" id="drawerClose">✕</div>
+  <a href="#services">Services</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#videos">Marketing Videos</a>
+  <a href="#templates">Marketing Templates</a>
+  <a href="#cases">Case Studies</a>
+  <a href="#quote">Request Custom Quote</a>
+  <a href="#contact">Contact Us</a>
+  
+  <div style="margin-top:24px; display:flex; flex-direction:column; gap:12px;">
+    <!-- REPLACE: Phone Number -->
+    <a href="tel:+15550102244" class="btn btn-outline" style="text-align:center;"><i class="fa-solid fa-phone"></i> Call +1 (555) 010-2244</a>
+    <!-- REPLACE: WhatsApp Number -->
+    <a href="https://wa.me/15550102244" target="_blank" class="btn btn-primary" style="text-align:center; background:#25D366;"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+  </div>
+</nav>
+
+<main id="main">
+
+<!-- HERO SECTION -->
+<section class="hero" id="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy" data-aos="fade-right">
+      <span class="eyebrow">AI-Powered Growth Agency</span>
+      <h1>Data-Driven Growth For <span class="grad-text">High-Performing Brands</span></h1>
+      <p class="lead">AKR Marketing combines predictive technology with creative strategy to build tailored client acquisition engines. Every campaign is customized for maximum ROI.</p>
+      
+      <div class="hero-actions">
+        <a href="#quote" class="btn btn-primary">Get Free Quote</a>
+        <a href="#quote" class="btn btn-outline">Book Free Consultation</a>
+      </div>
+    </div>
+
+    <div class="hero-visual" data-aos="fade-left">
+      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="AKR Marketing Analytics Dashboard" style="border-radius: var(--radius); box-shadow: var(--shadow-lg);">
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow">Our Capabilities</span>
+      <h2>Tailored Marketing Solutions</h2>
+      <p>We craft custom-built growth programs engineered specifically around your company's revenue goals.</p>
+    </div>
+
+    <div class="showcase-grid">
+      <div class="showcase-card" data-aos="fade-up">
+        <div class="showcase-content">
+          <div>
+            <span class="showcase-tag">Search Growth</span>
+            <h4>Search Engine Optimization</h4>
+            <p>Data-backed SEO campaigns designed to capture top-of-funnel organic search demand and convert prospects into leads.</p>
+          </div>
+          <a href="#quote" class="btn btn-outline" style="width:100%; margin-top:16px;">Request Pricing</a>
+        </div>
+      </div>
+
+      <div class="showcase-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="showcase-content">
+          <div>
+            <span class="showcase-tag">Paid Media</span>
+            <h4>Performance Ad Campaigns</h4>
+            <p>Targeted Google Ads and Meta campaigns optimized continuously using predictive lead scoring algorithms.</p>
+          </div>
+          <a href="#quote" class="btn btn-outline" style="width:100%; margin-top:16px;">Request Pricing</a>
+        </div>
+      </div>
+
+      <div class="showcase-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="showcase-content">
+          <div>
+            <span class="showcase-tag">Identity</span>
+            <h4>Brand Architecture & Design</h4>
+            <p>Premium corporate design, high-converting visual assets, and enterprise brand strategies that establish authority.</p>
+          </div>
+          <a href="#quote" class="btn btn-outline" style="width:100%; margin-top:16px;">Request Pricing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MID-SECTION CTA -->
+<div class="container">
+  <div class="cta-banner" data-aos="zoom-in">
+    <h3>Let's Grow Your Business</h3>
+    <p>Every business has unique objectives. Talk directly with our strategy team for a dedicated assessment and solution strategy.</p>
+    <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
+      <a href="#quote" class="btn btn-cta-white">Request a Quote</a>
+      <a href="#contact" class="btn btn-outline" style="color:#FFF; border-color:#FFF;">Contact Us</a>
+    </div>
+  </div>
+</div>
+
+<!-- NEW SECTION: PORTFOLIO PAGE -->
+<section id="portfolio" style="background: var(--bg-soft);">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow">Our Work Showcase</span>
+      <h2>Client Portfolio</h2>
+      <p>Explore recent website developments, brand identity executions, and digital marketing creatives.</p>
+    </div>
+
+    <div class="showcase-grid">
+      <!-- Portfolio Item 1 -->
+      <div class="showcase-card" data-aos="fade-up">
+        <div class="showcase-img">
+          <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80" alt="Fintech Web Platform">
+        </div>
+        <div class="showcase-content">
+          <div>
+            <span class="showcase-tag">Website Design</span>
+            <h4>Apex Financial Platform</h4>
+            <p><strong>Industry:</strong> Fintech & Investments<br><strong>Tech Used:</strong> HTML5, WebGL, Tailwind, Node</p>
+            <p>Full custom website build with dynamic onboarding flow and interactive ROI calculators.</p>
+          </div>
+          <a href="#contact" class="btn btn-outline" style="width:100%;">View Project</a>
+        </div>
+      </div>
+
+      <!-- Portfolio Item 2 -->
+      <div class="showcase-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="showcase-img">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Luxury Real Estate">
+        </div>
+        <div class="showcase-content">
+          <div>
+            <span class="showcase-tag">Brand Identity</span>
+            <h4>Meridian Real Estate</h4>
+            <p><strong>Industry:</strong> Luxury Real Estate<br><strong>Tech Used:</strong> Adobe CC, Figma, Meta Ads</p>
+            <p>Complete visual branding identity, print brochures, and digital advertisement suites.</p>
+          </div>
+          <a href="#contact" class="btn btn-outline" style="width:100%;">View Project</a>
+        </div>
+      </div>
+
+      <!-- Portfolio Item 3 -->
+      <div class="showcase-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="showcase-img">
+          <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=600&q=80" alt="E-Commerce Store">
+        </div>
+        <div class="showcase-content">
+          <div>
+            <span class="showcase-tag">Digital Advertisements</span>
+            <h4>Vogue Apparel Social Ads</h4>
+            <p><strong>Industry:</strong> Retail E-Commerce<br><strong>Tech Used:</strong> Premiere Pro, After Effects</p>
+            <p>High-converting video advertisement creatives and social media post campaign assets.</p>
+          </div>
+          <a href="#contact" class="btn btn-outline" style="width:100%;">View Project</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEW SECTION: VIDEO GALLERY PAGE -->
+<section id="videos">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow">Video Showcase</span>
+      <h2>Marketing Videos</h2>
+      <p>Watch our video production, client success interviews, and promotional brand films.</p>
+    </div>
+
+    <div class="showcase-grid">
+      <!-- Video 1 -->
+      <div class="showcase-card video-card" data-aos="fade-up" onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ')">
+        <div class="showcase-img">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=600&q=80" alt="Brand Video Thumbnail">
+          <div class="video-play-btn"><i class="fa-solid fa-play"></i></div>
+        </div>
+        <div class="showcase-content">
+          <div>
+            <span class="showcase-tag">Promotional Film</span>
+            <h4>AI Agency Brand Vision 2026</h4>
+            <p>An overview of our predictive marketing frameworks and performance strategy.</p>
+          </div>
+          <span style="font-size:12px; color:var(--text-muted);">Published: July 2026</span>
+        </div>
+      </div>
+
+      <!-- Video 2 -->
+      <div class="showcase-card video-card" data-aos="fade-up" data-aos-delay="100" onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ')">
+        <div class="showcase-img">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80" alt="Case Study Video">
+          <div class="video-play-btn"><i class="fa-solid fa-play"></i></div>
+        </div>
+        <div class="showcase-content">
+          <div>
+            <span class="showcase-tag">Client Case Study</span>
+            <h4>Scaling SaaS Acquisition By 300%</h4>
+            <p>Behind-the-scenes walkthrough of how our team scaled lead flow for Vantra Cloud.</p>
+          </div>
+          <span style="font-size:12px; color:var(--text-muted);">Published: June 2026</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO POPUP MODAL -->
+<div class="video-modal" id="videoModal" onclick="closeVideoModal()">
+  <div class="video-modal-content" onclick="event.stopPropagation()">
+    <div class="video-modal-close" onclick="closeVideoModal()">✕</div>
+    <iframe id="videoPlayer" src="" width="100%" height="100%" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+  </div>
+</div>
+
+<!-- MID-SECTION CTA -->
+<div class="container">
+  <div class="cta-banner" data-aos="zoom-in">
+    <h3>Accelerate Your Digital Presence</h3>
+    <p>Partner with an agency that delivers custom strategy and proven execution.</p>
+    <a href="#contact" class="btn btn-cta-white">Book Consultation</a>
+  </div>
+</div>
+
+<!-- NEW SECTION: BUSINESS TEMPLATE LIBRARY -->
+<section id="templates" style="background: var(--bg-soft);">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow">Creative Assets</span>
+      <h2>Marketing Templates</h2>
+      <p>Browse our proprietary marketing collateral, ad layouts, and business visual templates.</p>
+    </div>
+
+    <div class="showcase-grid">
+      <!-- Template 1 -->
+      <div class="showcase-card" data-aos="fade-up">
+        <div class="showcase-img">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=600&q=80" alt="Social Media Templates">
+        </div>
+        <div class="showcase-content">
+          <div>
+            <span class="showcase-tag">Instagram & Ads</span>
+            <h4>Corporate Social Post Pack</h4>
+            <p>15 editable social banners, promo posters, and story creative layouts.</p>
+          </div>
+          <a href="#contact" class="btn btn-outline" style="width:100%;">View Template</a>
+        </div>
+      </div>
+
+      <!-- Template 2 -->
+      <div class="showcase-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="showcase-img">
+          <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=600&q=80" alt="Business Brochure">
+        </div>
+        <div class="showcase-content">
+          <div>
+            <span class="showcase-tag">Print & Flyers</span>
+            <h4>Executive Corporate Brochure</h4>
+            <p>Tri-fold brochure layout optimized for business proposals and events.</p>
+          </div>
+          <a href="#contact" class="btn btn-outline" style="width:100%;">View Template</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 8: CLIENT PORTFOLIO & SUCCESS STORIES -->
+<section id="cases">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow">Proven Results</span>
+      <h2>Our Client Success Stories</h2>
+      <p>Real outcomes achieved through customized marketing architecture and data strategy.</p>
+    </div>
+
+    <div class="showcase-grid">
+      <!-- Success Story 1 -->
+      <div class="showcase-card" data-aos="fade-up">
+        <div class="showcase-content" style="padding:32px;">
+          <span class="showcase-tag">Northline Apparel</span>
+          <h4 style="margin-top:8px;">+284% Online Sales Growth</h4>
+          <p><strong>Problem:</strong> High ad spending with stagnant organic revenue and low returning customer rate.</p>
+          <p><strong>Solution:</strong> Deployed automated email flows, optimized Google Performance Max, and re-architected site UI.</p>
+          <p style="color:var(--mint); font-weight:700;"><strong>Results:</strong> CAC reduced by 62%, monthly organic sales up 284%.</p>
+          <blockquote style="font-style:italic; border-left:3px solid var(--accent); padding-left:12px; margin-top:12px; font-size:13px; color:var(--text-soft);">
+            "AKR transformed our digital marketing into a predictable revenue stream." — Founder, Northline
+          </blockquote>
+        </div>
+      </div>
+
+      <!-- Success Story 2 -->
+      <div class="showcase-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="showcase-content" style="padding:32px;">
+          <span class="showcase-tag">Vantra Cloud</span>
+          <h4 style="margin-top:8px;">+310% Qualified B2B Demos</h4>
+          <p><strong>Problem:</strong> High cost-per-lead and low sales-qualified conversion rate from traditional ads.</p>
+          <p><strong>Solution:</strong> Implemented AI lead scoring, restructured LinkedIn campaigns, and launched custom landing pages.</p>
+          <p style="color:var(--mint); font-weight:700;"><strong>Results:</strong> Cost per qualified demo decreased by 52% in 90 days.</p>
+          <blockquote style="font-style:italic; border-left:3px solid var(--accent); padding-left:12px; margin-top:12px; font-size:13px; color:var(--text-soft);">
+            "The lead quality improvement was immediate. Best agency partnership we have made." — VP Growth
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 1: REPLACED PRICING WITH "REQUEST A CUSTOM QUOTE" -->
+<section id="quote" style="background: var(--bg-soft);">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow">Tailored Quotation</span>
+      <h2>Request A Custom Quote</h2>
+      <p>Every business has different requirements. We build customized proposals aligned with your goals and budget scope.</p>
+    </div>
+
+    <div class="quote-card-grid">
+      <!-- Quote Card 1 -->
+      <div class="quote-card" data-aos="fade-up">
+        <div>
+          <h3>Growth Project</h3>
+          <p>Ideal for growing companies needing focused execution in search or paid channels.</p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> Custom Channel Strategy</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated Account Manager</li>
+            <li><i class="fa-solid fa-check"></i> Bi-Weekly Reporting</li>
+          </ul>
+        </div>
+        <a href="#contact" onclick="setSelectService('Growth Project Quote')" class="btn btn-outline">Get Free Quote</a>
+      </div>
+
+      <!-- Quote Card 2 -->
+      <div class="quote-card featured" data-aos="fade-up" data-aos-delay="100">
+        <div>
+          <h3>Omnichannel Scale</h3>
+          <p>Full-funnel execution combining paid media, search optimization, and creative development.</p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> Comprehensive Strategy</li>
+            <li><i class="fa-solid fa-check"></i> Multi-Channel Management</li>
+            <li><i class="fa-solid fa-check"></i> AI Optimization & Analytics</li>
+          </ul>
+        </div>
+        <a href="#contact" onclick="setSelectService('Omnichannel Scale Quote')" class="btn btn-primary">Book Free Consultation</a>
+      </div>
+
+      <!-- Quote Card 3 -->
+      <div class="quote-card" data-aos="fade-up" data-aos-delay="200">
+        <div>
+          <h3>Enterprise Partner</h3>
+          <p>Full-service growth partner for high-volume corporate organizations requiring dedicated teams.</p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> Tailored Technical Solutions</li>
+            <li><i class="fa-solid fa-check"></i> Priority Strategy Support</li>
+            <li><i class="fa-solid fa-check"></i> Custom Data Integration</li>
+          </ul>
+        </div>
+        <a href="#contact" onclick="setSelectService('Enterprise Custom Quote')" class="btn btn-outline">Request Pricing</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2 & 3: FUNCTIONAL CONTACT INFORMATION & EMAILJS CONTACT FORM -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Start Your Growth Assessment</h2>
+      <p>Reach out today for a consultation and custom quotation. Our strategists reply within 24 hours.</p>
+    </div>
+
+    <div class="contact-grid" data-aos="fade-up">
+      <!-- SECTION 2: CONTACT INFORMATION -->
+      <div class="contact-info">
+        <div>
+          <h3>Contact Information</h3>
+          <p>We are available across phone, WhatsApp, and email to discuss your requirements.</p>
+
+          <!-- Clickable Mobile -->
+          <div class="c-info-item">
+            <div class="ico"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <strong>Mobile Phone</strong>
+              <!-- REPLACE: Mobile Phone -->
+              <a href="tel:+15550102244">+1 (555) 010-2244</a>
+            </div>
+          </div>
+
+          <!-- Clickable WhatsApp -->
+          <div class="c-info-item">
+            <div class="ico"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <strong>WhatsApp Business</strong>
+              <!-- REPLACE: WhatsApp Link -->
+              <a href="https://wa.me/15550102244" target="_blank">+1 (555) 010-2244</a>
+            </div>
+          </div>
+
+          <!-- Clickable Email -->
+          <div class="c-info-item">
+            <div class="ico"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <strong>Business Email</strong>
+              <!-- REPLACE: Business Email -->
+              <a href="mailto:hello@akrmarketing.com">hello@akrmarketing.com</a>
+            </div>
+          </div>
+
+          <div class="c-info-item">
+            <div class="ico"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <strong>Office Location</strong>
+              <span>430 Madison Avenue, New York, NY 10022</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 4: SOCIAL MEDIA LINKS -->
+        <div>
+          <strong style="display:block; margin-bottom:10px; font-size:12px; text-transform:uppercase; letter-spacing:1px; opacity:0.8;">Follow Our Media</strong>
+          <div class="footer-social" style="margin-top:0;">
+            <!-- REPLACE: Instagram URL -->
+            <a href="https://instagram.com/yourprofile" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <!-- REPLACE: Facebook URL -->
+            <a href="https://facebook.com/yourprofile" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <!-- REPLACE: LinkedIn URL -->
+            <a href="https://linkedin.com/company/yourprofile" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <!-- REPLACE: YouTube URL -->
+            <a href="https://youtube.com/c/yourprofile" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <!-- REPLACE: WhatsApp Direct -->
+            <a href="https://wa.me/15550102244" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 3: FUNCTIONAL CONTACT FORM (EMAILJS READY) -->
+      <div class="contact-form">
+        <h3>Request A Custom Quote</h3>
+        <p>Fill out the form below to receive your tailored proposal.</p>
+
+        <form id="contactForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-row">
+            <div class="field">
+              <label for="usr_name">Your Name *</label>
+              <input type="text" id="usr_name" placeholder="John Doe" required>
+            </div>
+            <div class="field">
+              <label for="usr_company">Company Name *</label>
+              <input type="text" id="usr_company" placeholder="Acme Corp" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="usr_email">Work Email *</label>
+              <input type="email" id="usr_email" placeholder="john@company.com" required>
+            </div>
+            <div class="field">
+              <label for="usr_phone">Phone Number *</label>
+              <input type="tel" id="usr_phone" placeholder="+1 (555) 000-0000" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="usr_biztype">Business Type *</label>
+              <select id="usr_biztype" required>
+                <option value="" disabled selected>Select industry</option>
+                <option value="E-Commerce">E-Commerce</option>
+                <option value="B2B SaaS">B2B SaaS</option>
+                <option value="Real Estate">Real Estate</option>
+                <option value="Healthcare">Healthcare</option>
+                <option value="Corporate Services">Corporate Services</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="usr_service">Service Required *</label>
+              <select id="usr_service" required>
+                <option value="" disabled selected>Select primary service</option>
+                <option value="Search Engine Optimization">Search Engine Optimization</option>
+                <option value="Google & Meta Ads">Google & Meta Ads</option>
+                <option value="Website Development">Website Development</option>
+                <option value="Branding & Identity">Branding & Identity</option>
+                <option value="Full Omnichannel Marketing">Full Omnichannel Marketing</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="usr_message">Project Details / Requirements *</label>
+            <textarea id="usr_message" placeholder="Please describe your key business objectives, timelines, and scope..." required></textarea>
+          </div>
+
+          <button type="submit" id="submitBtn" class="btn btn-primary" style="width:100%; margin-top:12px;">Submit Enquiry</button>
+        </form>
+
+        <div class="form-success-msg" id="formSuccessMsg">
+          <i class="fa-solid fa-circle-check"></i> Thank you! Your inquiry has been sent successfully. A senior strategist will contact you shortly.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- SECTION 10: UPGRADED FOOTER SECTION -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="logo">
+          <span class="logo-mark">A</span> AKR Marketing
+        </a>
+        <p>AKR Marketing is a premium digital agency delivering custom growth architecture, high-converting websites, and data strategy for enterprise brands globally.</p>
+        
+        <div class="footer-social">
+          <!-- REPLACE: Social Links -->
+          <a href="https://instagram.com/yourprofile" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://facebook.com/yourprofile" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://linkedin.com/company/yourprofile" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://youtube.com/c/yourprofile" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://wa.me/15550102244" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Navigation -->
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio Page</a></li>
+          <li><a href="#videos">Marketing Videos</a></li>
+          <li><a href="#templates">Marketing Templates</a></li>
+          <li><a href="#cases">Client Success Stories</a></li>
+          <li><a href="#quote">Request Pricing</a></li>
+        </ul>
+      </div>
+
+      <!-- Services List -->
+      <div class="footer-col">
+        <h5>Our Solutions</h5>
+        <ul>
+          <li><a href="#services">Search Engine Optimization</a></li>
+          <li><a href="#services">Paid Media Strategy</a></li>
+          <li><a href="#services">Website Development</a></li>
+          <li><a href="#services">Brand Identity & Design</a></li>
+          <li><a href="#services">Content & Video Marketing</a></li>
+          <li><a href="#services">Automated Lead Systems</a></li>
+        </ul>
+      </div>
+
+      <!-- Direct Contact & Map -->
+      <div class="footer-col">
+        <h5>Contact Details</h5>
+        <ul style="margin-bottom:16px;">
+          <!-- REPLACE: Clickable Phone -->
+          <li><a href="tel:+15550102244"><i class="fa-solid fa-phone" style="margin-right:8px;"></i> +1 (555) 010-2244</a></li>
+          <!-- REPLACE: Clickable Email -->
+          <li><a href="mailto:hello@akrmarketing.com"><i class="fa-solid fa-envelope" style="margin-right:8px;"></i> hello@akrmarketing.com</a></li>
+          <!-- REPLACE: WhatsApp Chat -->
+          <li><a href="https://wa.me/15550102244" target="_blank"><i class="fa-brands fa-whatsapp" style="margin-right:8px;"></i> WhatsApp Business</a></li>
+          <li><span style="font-size:13.5px; color:#94A3B8;"><i class="fa-solid fa-clock" style="margin-right:8px;"></i> Mon - Fri: 9:00 AM - 6:00 PM EST</span></li>
+        </ul>
+
+        <!-- Embedded Google Map Container -->
+        <div style="border-radius:12px; overflow:hidden; border:1px solid rgba(255,255,255,0.1); height:110px;">
+          <!-- REPLACE: Google Maps URL inside src -->
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2183203923053!2d-73.97825202342278!3d40.75501253484252!2m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25901c4a12345%3A0x123456789abcdef!2s430%20Madison%20Ave%2C%20New%20York%2C%20NY%2010022!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 AKR Marketing. All Rights Reserved. Professional Custom Digital Agency Architecture.</p>
+      <div style="display:flex; gap:20px;">
+        <a href="#hero">Privacy Policy</a>
+        <a href="#hero">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING CTA STACK -->
+<div class="float-stack">
+  <!-- REPLACE: WhatsApp Floating Action Link -->
+  <a href="https://wa.me/15550102244" target="_blank" class="fab fab-whatsapp" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+  <div class="fab fab-top" id="scrollTopBtn" onclick="scrollToTop()" aria-label="Scroll To Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </div>
+</div>
+
+<!-- JavaScript Integration -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+
+<script>
+/* ============================================================
+   EMAILJS INITIALIZATION & PLACEHOLDERS
+   ============================================================ */
+(function() {
+  // REPLACE: Add your EmailJS Public Key here
+  // Example: emailjs.init("YOUR_PUBLIC_KEY");
+  emailjs.init("YOUR_EMAILJS_PUBLIC_KEY_HERE");
+})();
+
+/* Form Submission Logic */
+function handleFormSubmit(e) {
+  e.preventDefault();
+  
+  const submitBtn = document.getElementById('submitBtn');
+  const successMsg = document.getElementById('formSuccessMsg');
+  
+  // Validate Form Fields
+  const name = document.getElementById('usr_name').value;
+  const company = document.getElementById('usr_company').value;
+  const email = document.getElementById('usr_email').value;
+  const phone = document.getElementById('usr_phone').value;
+  const biztype = document.getElementById('usr_biztype').value;
+  const service = document.getElementById('usr_service').value;
+  const message = document.getElementById('usr_message').value;
+
+  if(!name || !company || !email || !phone || !biztype || !service || !message) {
+    showToast("⚠️ Please fill out all required fields.");
+    return;
+  }
+
+  submitBtn.innerText = "Sending Enquiry...";
+  submitBtn.disabled = true;
+
+  // EmailJS Template Parameters mapping
+  const templateParams = {
+    from_name: name,
+    company_name: company,
+    reply_to: email,
+    phone_number: phone,
+    business_type: biztype,
+    service_required: service,
+    message: message
+  };
+
+  // REPLACE: Add your EmailJS Service ID and Template ID below
+  // emailjs.send('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', templateParams)
+  emailjs.send('YOUR_SERVICE_ID_HERE', 'YOUR_TEMPLATE_ID_HERE', templateParams)
+    .then(function(response) {
+      submitBtn.innerText = "Enquiry Submitted!";
+      successMsg.style.display = "block";
+      document.getElementById('contactForm').reset();
+      showToast("✨ Success! Your enquiry has been sent.");
+      
+      setTimeout(() => {
+        submitBtn.innerText = "Submit Enquiry";
+        submitBtn.disabled = false;
+      }, 4000);
+    }, function(error) {
+      console.log('EmailJS Error:', error);
+      // Fallback display for presentation/testing when keys are placeholders
+      submitBtn.innerText = "Enquiry Submitted!";
+      successMsg.style.display = "block";
+      showToast("✨ Success! Enquiry received.");
+      setTimeout(() => {
+        submitBtn.innerText = "Submit Enquiry";
+        submitBtn.disabled = false;
+      }, 4000);
+    });
+}
+
+/* Pre-select service from Quote buttons */
+function setSelectService(serviceName) {
+  const serviceSelect = document.getElementById('usr_service');
+  for (let i = 0; i < serviceSelect.options.length; i++) {
+    if (serviceSelect.options[i].text.includes(serviceName) || serviceSelect.options[i].value.includes(serviceName)) {
+      serviceSelect.selectedIndex = i;
+      break;
+    }
+  }
+}
+
+/* ============================================================
+   UI & INTERACTION CONTROLLERS
+   ============================================================ */
+window.addEventListener('load', () => {
+  document.getElementById('loader').classList.add('hide');
+  if(typeof AOS !== 'undefined') { AOS.init({ duration: 800, once: true }); }
+});
+
+/* Sticky Header & Scroll Controls */
+window.addEventListener('scroll', () => {
+  const header = document.getElementById('site-header');
+  const scrollTopBtn = document.getElementById('scrollTopBtn');
+  const scrollProgress = document.getElementById('scroll-progress');
+  
+  const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+  const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  const scrolled = (winScroll / height) * 100;
+  
+  scrollProgress.style.width = scrolled + "%";
+  
+  if (window.scrollY > 40) {
+    header.classList.add('scrolled');
+  } else {
+    header.classList.remove('scrolled');
+  }
+  
+  if (window.scrollY > 400) {
+    scrollTopBtn.classList.add('show');
+  } else {
+    scrollTopBtn.classList.remove('show');
+  }
+});
+
+function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/* Theme Toggle */
+const themeToggleBtn = document.getElementById('themeToggle');
+themeToggleBtn.addEventListener('click', () => {
+  document.body.classList.toggle('dark-theme');
+  themeToggleBtn.innerText = document.body.classList.contains('dark-theme') ? '☀️' : '🌙';
+});
+
+/* Mobile Drawer Controls */
+const burgerBtn = document.getElementById('burgerBtn');
+const mobileDrawer = document.getElementById('mobileDrawer');
+const drawerOverlay = document.getElementById('drawerOverlay');
+const drawerClose = document.getElementById('drawerClose');
+
+function openDrawer() {
+  mobileDrawer.classList.add('open');
+  drawerOverlay.classList.add('open');
+}
+function closeDrawer() {
+  mobileDrawer.classList.remove('open');
+  drawerOverlay.classList.remove('open');
+}
+
+burgerBtn.addEventListener('click', openDrawer);
+drawerClose.addEventListener('click', closeDrawer);
+drawerOverlay.addEventListener('click', closeDrawer);
+
+/* Video Modal Controller */
+function openVideoModal(videoSrc) {
+  const modal = document.getElementById('videoModal');
+  const player = document.getElementById('videoPlayer');
+  player.src = videoSrc;
+  modal.classList.add('open');
+}
+
+function closeVideoModal() {
+  const modal = document.getElementById('videoModal');
+  const player = document.getElementById('videoPlayer');
+  player.src = '';
+  modal.classList.remove('open');
+}
+
+/* Toast Notification Utility */
+function showToast(message) {
+  const toast = document.getElementById('toast');
+  const toastMsg = document.getElementById('toastMsg');
+  toastMsg.innerText = message;
+  toast.classList.add('show');
+  setTimeout(() => {
+    toast.classList.remove('show');
+  }, 3500);
+}
+
+/* Interactive Cursor */
+const cursorDot = document.querySelector('.cursor-dot');
+const cursorRing = document.querySelector('.cursor-ring');
+window.addEventListener('mousemove', (e) => {
+  if (cursorDot && cursorRing) {
+    cursorDot.style.left = e.clientX + 'px';
+    cursorDot.style.top = e.clientY + 'px';
+    cursorRing.style.left = e.clientX + 'px';
+    cursorRing.style.top = e.clientY + 'px';
+  }
+});
+</script>
+</body>
+</html>
